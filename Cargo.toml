@@ -3,7 +3,7 @@ name = "ai-music-mcp"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-authors = ["Purple Squirrel Media LLC"]
+authors = ["Matthew Karsten <matthewkarstenconnects@gmail.com>"]
 
 [[bin]]
 name = "ai-music-mcp"
